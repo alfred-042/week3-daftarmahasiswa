@@ -1,0 +1,58 @@
+com.example.daftarmahasiswa.app-profileinstaller-1.3.1-0 C:\Users\pongm\.gradle\caches\9.0.0\transforms\00f46fdbd3676aff033ea7d0626d6e99\transformed\profileinstaller-1.3.1\res
+com.example.daftarmahasiswa.app-lifecycle-viewmodel-ktx-2.8.7-1 C:\Users\pongm\.gradle\caches\9.0.0\transforms\02be28ed3c37f0bc8fcefc87d52cdde0\transformed\lifecycle-viewmodel-ktx-2.8.7\res
+com.example.daftarmahasiswa.app-lifecycle-viewmodel-savedstate-2.8.7-2 C:\Users\pongm\.gradle\caches\9.0.0\transforms\090514f3242e50b05d8a4ae9a15a66ee\transformed\lifecycle-viewmodel-savedstate-2.8.7\res
+com.example.daftarmahasiswa.app-navigation-common-ktx-2.8.5-3 C:\Users\pongm\.gradle\caches\9.0.0\transforms\10659eb66139392d6a6d6b7aacf7a56d\transformed\navigation-common-ktx-2.8.5\res
+com.example.daftarmahasiswa.app-lifecycle-viewmodel-release-4 C:\Users\pongm\.gradle\caches\9.0.0\transforms\119338a6cc88a4f3f112e0128b2b946e\transformed\lifecycle-viewmodel-release\res
+com.example.daftarmahasiswa.app-material-ripple-release-5 C:\Users\pongm\.gradle\caches\9.0.0\transforms\13f45055e205051608d8fab95cdde06c\transformed\material-ripple-release\res
+com.example.daftarmahasiswa.app-ui-release-6 C:\Users\pongm\.gradle\caches\9.0.0\transforms\141c9a4df027e74c242d8f373a2f2f20\transformed\ui-release\res
+com.example.daftarmahasiswa.app-navigation-runtime-2.8.5-7 C:\Users\pongm\.gradle\caches\9.0.0\transforms\1698d7142a3cd4e0ce62dfbf30fee6dd\transformed\navigation-runtime-2.8.5\res
+com.example.daftarmahasiswa.app-navigation-common-2.8.5-8 C:\Users\pongm\.gradle\caches\9.0.0\transforms\17c9bb1837f9208c75c24a3d85725f28\transformed\navigation-common-2.8.5\res
+com.example.daftarmahasiswa.app-activity-1.9.3-9 C:\Users\pongm\.gradle\caches\9.0.0\transforms\18a7053dada9f5619e68cddef2c60e22\transformed\activity-1.9.3\res
+com.example.daftarmahasiswa.app-activity-ktx-1.9.3-10 C:\Users\pongm\.gradle\caches\9.0.0\transforms\1b571d8c29b236b48a7f128bd27016bd\transformed\activity-ktx-1.9.3\res
+com.example.daftarmahasiswa.app-activity-compose-1.9.3-11 C:\Users\pongm\.gradle\caches\9.0.0\transforms\1f9bcaba4729a4b10010b5a85403abd7\transformed\activity-compose-1.9.3\res
+com.example.daftarmahasiswa.app-ui-tooling-preview-release-12 C:\Users\pongm\.gradle\caches\9.0.0\transforms\23d5067b3696c016a1717a704ee8df42\transformed\ui-tooling-preview-release\res
+com.example.daftarmahasiswa.app-lifecycle-process-2.8.7-13 C:\Users\pongm\.gradle\caches\9.0.0\transforms\23ecb2902616533522f5d29222f317a3\transformed\lifecycle-process-2.8.7\res
+com.example.daftarmahasiswa.app-lifecycle-livedata-core-2.8.7-14 C:\Users\pongm\.gradle\caches\9.0.0\transforms\26728d07799187c242e45858695bc796\transformed\lifecycle-livedata-core-2.8.7\res
+com.example.daftarmahasiswa.app-material3-release-15 C:\Users\pongm\.gradle\caches\9.0.0\transforms\2d8deb8194920be506fb4a88a263f83c\transformed\material3-release\res
+com.example.daftarmahasiswa.app-savedstate-1.2.1-16 C:\Users\pongm\.gradle\caches\9.0.0\transforms\2df74538330f8871dea017a3cf8ebdd4\transformed\savedstate-1.2.1\res
+com.example.daftarmahasiswa.app-lifecycle-runtime-compose-release-17 C:\Users\pongm\.gradle\caches\9.0.0\transforms\2efb478b70d9e9177cd10a40111b208c\transformed\lifecycle-runtime-compose-release\res
+com.example.daftarmahasiswa.app-ui-text-release-18 C:\Users\pongm\.gradle\caches\9.0.0\transforms\32fe57258b391be35d358436441f102d\transformed\ui-text-release\res
+com.example.daftarmahasiswa.app-material-icons-core-release-19 C:\Users\pongm\.gradle\caches\9.0.0\transforms\3e434c74618dc75206c5185a3cd4b1a4\transformed\material-icons-core-release\res
+com.example.daftarmahasiswa.app-lifecycle-viewmodel-compose-release-20 C:\Users\pongm\.gradle\caches\9.0.0\transforms\41712e71ffffbee5837e52d06970defa\transformed\lifecycle-viewmodel-compose-release\res
+com.example.daftarmahasiswa.app-ui-test-manifest-1.7.6-21 C:\Users\pongm\.gradle\caches\9.0.0\transforms\424de1cf71d27f61568ff2335cc61830\transformed\ui-test-manifest-1.7.6\res
+com.example.daftarmahasiswa.app-ui-util-release-22 C:\Users\pongm\.gradle\caches\9.0.0\transforms\4669ad371911c83e503a80422e8ef1c6\transformed\ui-util-release\res
+com.example.daftarmahasiswa.app-ui-graphics-release-23 C:\Users\pongm\.gradle\caches\9.0.0\transforms\519615d2ea80c32cac789b3129428a14\transformed\ui-graphics-release\res
+com.example.daftarmahasiswa.app-graphics-path-1.0.1-24 C:\Users\pongm\.gradle\caches\9.0.0\transforms\5733b08c64122110c91ebad28c418301\transformed\graphics-path-1.0.1\res
+com.example.daftarmahasiswa.app-startup-runtime-1.1.1-25 C:\Users\pongm\.gradle\caches\9.0.0\transforms\5990fa23ecc23f02fe53b6938c40c12a\transformed\startup-runtime-1.1.1\res
+com.example.daftarmahasiswa.app-material-release-26 C:\Users\pongm\.gradle\caches\9.0.0\transforms\5ca5b496f07501f6055910cd88a6d96a\transformed\material-release\res
+com.example.daftarmahasiswa.app-core-runtime-2.2.0-27 C:\Users\pongm\.gradle\caches\9.0.0\transforms\725c6581883a8b8bb6526f1d5695cf49\transformed\core-runtime-2.2.0\res
+com.example.daftarmahasiswa.app-lifecycle-runtime-ktx-release-28 C:\Users\pongm\.gradle\caches\9.0.0\transforms\738034281e1f36043d3c741eef594974\transformed\lifecycle-runtime-ktx-release\res
+com.example.daftarmahasiswa.app-core-ktx-1.15.0-29 C:\Users\pongm\.gradle\caches\9.0.0\transforms\74ea43e93165cbbbceae34c3dd57965e\transformed\core-ktx-1.15.0\res
+com.example.daftarmahasiswa.app-savedstate-ktx-1.2.1-30 C:\Users\pongm\.gradle\caches\9.0.0\transforms\7768e084b04d9851863feb39bfbe9636\transformed\savedstate-ktx-1.2.1\res
+com.example.daftarmahasiswa.app-navigation-runtime-ktx-2.8.5-31 C:\Users\pongm\.gradle\caches\9.0.0\transforms\7f6f032eea510e45196fb74e60bc063a\transformed\navigation-runtime-ktx-2.8.5\res
+com.example.daftarmahasiswa.app-material-icons-extended-release-32 C:\Users\pongm\.gradle\caches\9.0.0\transforms\87a94b88f2c1dbdb09e582a968b098ab\transformed\material-icons-extended-release\res
+com.example.daftarmahasiswa.app-ui-unit-release-33 C:\Users\pongm\.gradle\caches\9.0.0\transforms\8f39ac92683fb527f8323b43cf19f404\transformed\ui-unit-release\res
+com.example.daftarmahasiswa.app-core-1.15.0-34 C:\Users\pongm\.gradle\caches\9.0.0\transforms\a531afd26385af30f177e59f329ae276\transformed\core-1.15.0\res
+com.example.daftarmahasiswa.app-ui-geometry-release-35 C:\Users\pongm\.gradle\caches\9.0.0\transforms\af24357e4ec051095cbd894a8c3496b9\transformed\ui-geometry-release\res
+com.example.daftarmahasiswa.app-foundation-release-36 C:\Users\pongm\.gradle\caches\9.0.0\transforms\b951eaf9ee2517e37c020182f928e525\transformed\foundation-release\res
+com.example.daftarmahasiswa.app-customview-poolingcontainer-1.0.0-37 C:\Users\pongm\.gradle\caches\9.0.0\transforms\c24c1c84b7861b339f9420de75016380\transformed\customview-poolingcontainer-1.0.0\res
+com.example.daftarmahasiswa.app-runtime-release-38 C:\Users\pongm\.gradle\caches\9.0.0\transforms\c616371e8e17223a12c31212396d3b2b\transformed\runtime-release\res
+com.example.daftarmahasiswa.app-lifecycle-runtime-release-39 C:\Users\pongm\.gradle\caches\9.0.0\transforms\ce3cedf4a54349a609d06ed868c347b4\transformed\lifecycle-runtime-release\res
+com.example.daftarmahasiswa.app-emoji2-1.3.0-40 C:\Users\pongm\.gradle\caches\9.0.0\transforms\ce705dcf65054691fcd3d04d7854c306\transformed\emoji2-1.3.0\res
+com.example.daftarmahasiswa.app-foundation-layout-release-41 C:\Users\pongm\.gradle\caches\9.0.0\transforms\cedc05a8833abb52ae4b1185ad620172\transformed\foundation-layout-release\res
+com.example.daftarmahasiswa.app-runtime-saveable-release-42 C:\Users\pongm\.gradle\caches\9.0.0\transforms\d6b2fa7cc9aec4e7d68732328be16038\transformed\runtime-saveable-release\res
+com.example.daftarmahasiswa.app-tracing-1.2.0-43 C:\Users\pongm\.gradle\caches\9.0.0\transforms\d7917a3514424bc49fb0afb63ba3b84e\transformed\tracing-1.2.0\res
+com.example.daftarmahasiswa.app-animation-release-44 C:\Users\pongm\.gradle\caches\9.0.0\transforms\d80f19294565c5156e22e2aff37dd13e\transformed\animation-release\res
+com.example.daftarmahasiswa.app-ui-tooling-data-release-45 C:\Users\pongm\.gradle\caches\9.0.0\transforms\d80f8fb1c21642b14b1aa40f21494e7f\transformed\ui-tooling-data-release\res
+com.example.daftarmahasiswa.app-annotation-experimental-1.4.1-46 C:\Users\pongm\.gradle\caches\9.0.0\transforms\e5c1e24b12bbbaf7ee9e2e6b7ac14839\transformed\annotation-experimental-1.4.1\res
+com.example.daftarmahasiswa.app-animation-core-release-47 C:\Users\pongm\.gradle\caches\9.0.0\transforms\e778fd4cf9aceab22b66815f6b03593a\transformed\animation-core-release\res
+com.example.daftarmahasiswa.app-ui-tooling-release-48 C:\Users\pongm\.gradle\caches\9.0.0\transforms\eaa6b620cd711dfc8edb34d36944fde9\transformed\ui-tooling-release\res
+com.example.daftarmahasiswa.app-navigation-compose-2.8.5-49 C:\Users\pongm\.gradle\caches\9.0.0\transforms\f745c8beada0d805f3b96e5980238554\transformed\navigation-compose-2.8.5\res
+com.example.daftarmahasiswa.app-pngs-50 E:\New folder (2)\Week3_DaftarMahasiswa\app\build\generated\res\pngs\debug
+com.example.daftarmahasiswa.app-resValues-51 E:\New folder (2)\Week3_DaftarMahasiswa\app\build\generated\res\resValues\debug
+com.example.daftarmahasiswa.app-updated_navigation_xml-52 E:\New folder (2)\Week3_DaftarMahasiswa\app\build\generated\updated_navigation_xml\debug
+com.example.daftarmahasiswa.app-packageDebugResources-53 E:\New folder (2)\Week3_DaftarMahasiswa\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.daftarmahasiswa.app-packageDebugResources-54 E:\New folder (2)\Week3_DaftarMahasiswa\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.daftarmahasiswa.app-debug-55 E:\New folder (2)\Week3_DaftarMahasiswa\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.daftarmahasiswa.app-debug-56 E:\New folder (2)\Week3_DaftarMahasiswa\app\src\debug\res
+com.example.daftarmahasiswa.app-main-57 E:\New folder (2)\Week3_DaftarMahasiswa\app\src\main\res
